@@ -47,14 +47,6 @@ Where `mean` and `std` are learned **only from the training set** to avoid data 
 - Always **fit the scaler on the training data only**, then apply it to the test data.
 - Standardization is influenced by outliers, since the mean and standard deviation are both affected by extreme values.
 
-## Results
-
-Fill this in with the numbers from your own run:
-
-| Model               | Accuracy (Unscaled) | Accuracy (Scaled) |
-| ------------------- | ------------------- | ----------------- |
-| Logistic Regression | _your result_       | _your result_     |
-| Decision Tree       | _your result_       | _your result_     |
 
 ## Tech Stack
 
@@ -92,7 +84,6 @@ Fill this in with the numbers from your own run:
    jupyter notebook FeatureScaling_Standardization_.ipynb
    ```
 
-> **Note:** The outlier section uses `df.append()`, which was removed in pandas 2.0. If you are on a recent pandas version, replace it with `pd.concat([df, new_rows], ignore_index=True)`.
 
 ## Dataset
 
@@ -109,13 +100,5 @@ The **Social Network Ads** dataset contains information about users of a social 
 **Rahul Bhavsar**
 B.Sc. Computer Science student | Aspiring Data Scientist
 GitHub: [@RahulBhavsar7982](https://github.com/RahulBhavsar7982)
-
-## Next Steps
-
-- Compare with other techniques such as Min-Max Scaling, Robust Scaling, and Normalization
-- Test the effect of scaling on more models (KNN, SVM)
-- Build a `Pipeline` that combines scaling and modelling
-
----
 
 If you found this useful, consider giving the repo a star.
